@@ -1,0 +1,11 @@
+# Local mod packages are still under review.
+/mods/
+
+# Skills that are not cleared for publication yet.
+/skills/bannerlord-mod-localization/
+/skills/bannerlord-mod-package-update/
+/skills/bannerlord-performance-lab/
+
+# Python compilation artifacts.
+__pycache__/
+*.py[cod]
