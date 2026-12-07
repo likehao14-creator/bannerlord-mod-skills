@@ -1,18 +1,43 @@
-# first
+# Bannerlord Mod Skills
 
-本仓库暂存可确认原创的《骑马与砍杀2：霸主》模组制作技能。
+面向《骑马与砍杀 2：霸主》模组制作与维护的 Codex 技能集合，帮助 AI 助手按明确范围完成项目搭建、开发、排查、兼容性审计和 DLL 分析。
 
-当前仅发布技能文档和配套脚本，不包含模组成品、游戏文件、个人配置或内部记录。技能中的本机路径已替换为通用表述。
+本仓库当前只包含技能说明、参考资料和配套脚本，不包含模组成品、游戏文件或个人配置。
 
-## 当前范围
+## 技能一览
 
-- `bannerlord-mod-bootstrap`
-- `bannerlord-mod-compatibility-audit`
-- `bannerlord-mod-conflict-audit`
-- `bannerlord-mod-development`
-- `bannerlord-mod-dll-decompile`
-- `bannerlord-mod-tweak`
+| 技能 | 适用场景 |
+| --- | --- |
+| [`bannerlord-mod-bootstrap`](skills/bannerlord-mod-bootstrap) | 创建新的 Bannerlord Mod 工作区或项目。 |
+| [`bannerlord-mod-development`](skills/bannerlord-mod-development) | 规划、开发、修复、重构与审查模组代码。 |
+| [`bannerlord-mod-tweak`](skills/bannerlord-mod-tweak) | 制作数值调整、小型功能和局部补丁。 |
+| [`bannerlord-mod-conflict-audit`](skills/bannerlord-mod-conflict-audit) | 排查单个模组的依赖、加载和运行故障。 |
+| [`bannerlord-mod-compatibility-audit`](skills/bannerlord-mod-compatibility-audit) | 审计一组模组的兼容性并维护审查记录。 |
+| [`bannerlord-mod-dll-decompile`](skills/bannerlord-mod-dll-decompile) | 只读分析模组或游戏程序集的实现与调用入口。 |
 
-## 许可
+## 怎么选择
 
-本仓库当前未声明统一开源许可。各文件的公开许可范围仍待作者逐项确认，转载、改编或再发布前请先取得作者许可。
+- 新建工程时使用 `bannerlord-mod-bootstrap`。
+- 实现功能或修复代码时使用 `bannerlord-mod-development`。只做局部数值或行为调整时使用 `bannerlord-mod-tweak`。
+- 遇到某个模组无法加载、功能无效或依赖不明时使用 `bannerlord-mod-conflict-audit`。需要系统检查整套模组组合时使用 `bannerlord-mod-compatibility-audit`。
+- 需要确认 DLL 内部实现、Harmony 目标或真实调用路径时使用 `bannerlord-mod-dll-decompile`。
+
+## 安装
+
+将所需技能目录复制到 Codex 的技能目录中，例如：
+
+```text
+%USERPROFILE%\.codex\skills\<skill-name>\
+```
+
+每项技能至少需要包含 `SKILL.md`。如果该技能目录还带有 `references/`、`scripts/`、`assets/` 或 `agents/`，请一并复制，以保留完整功能。
+
+## 许可与来源
+
+技能正文由本仓库维护者编写。部分说明会引用官方文档或其他项目的公开技术资料，具体来源列在相应文件中。
+
+本仓库尚未声明统一开源许可证。公开可见不自动授予转载、改编或再发布权限。使用或分发前，请查看对应文件中的来源说明并取得必要授权。
+
+## 反馈
+
+欢迎通过 GitHub Issues 提交技能错误报告、适用性问题或改进建议。请描述技能名称、使用场景和可复现的问题，避免附上存档、日志或配置中的个人信息。
