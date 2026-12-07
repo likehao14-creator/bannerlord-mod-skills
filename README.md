@@ -4,6 +4,10 @@
 
 本仓库当前只包含技能说明、参考资料和配套脚本，不包含模组成品、游戏文件或个人配置。
 
+## 下载
+
+下载全部已发布技能：[bannerlord-mod-skills-v1.0.0.zip](https://github.com/likehao14-creator/bannerlord-mod-skills/releases/latest/download/bannerlord-mod-skills-v1.0.0.zip)。也可以打开 [Releases](https://github.com/likehao14-creator/bannerlord-mod-skills/releases) 查看版本与更新说明。
+
 ## 技能一览
 
 | 技能 | 适用场景 |
